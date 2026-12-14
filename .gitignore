@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.test.png
+experiment.local.md

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rover Lab · Arduino Explorer</title></head>
+<body>
+<header><strong><i data-lucide="box"></i>Rover Lab</strong><span>Arduino Robot Explorer</span><select id="language" dir="ltr"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="ar" lang="ar">العربية</option></select><button id="demo">▶ Watch demo</button><button id="help"><i data-lucide="circle-help"></i> Controls</button><button id="full" title="Fullscreen"><i data-lucide="maximize"></i></button></header>
+<main>
+<section>
+<div id="intro"><small>MODEL &nbsp; / &nbsp; 01</small><h1>Arduino Rover</h1><div>4WD obstacle-avoiding robot</div></div>
+<div id="view"></div>
+<div id="camera"><button id="plus" title="Zoom in"><i data-lucide="plus"></i></button><button id="minus" title="Zoom out"><i data-lucide="minus"></i></button><button id="home" title="Reset view"><i data-lucide="rotate-ccw"></i></button></div>
+<nav><button id="explode"><i data-lucide="layers"></i>Explode</button><button id="xray"><i data-lucide="scan-line"></i>X-ray</button><button id="spin"><i data-lucide="orbit"></i>Auto-rotate</button></nav>
+<nav id="playback"><button id="pause">Pause</button><button id="step">Next step</button><button id="restart">Restart</button></nav></section>
+<aside><h2>Components <b>08</b></h2><div id="list"></div></aside>
+<aside id="lesson">
+<small>LIVE SIMULATION</small>
+<h2 id="phase"></h2><p id="reason"></p>
+<div class="meter">Sensor clearance <strong id="range"></strong></div>
+<progress max="320" id="bar"></progress>
+<p>Stop at 25 cm or less</p>
+<div class="meter">Left <b id="left"></b> Right <b id="right"></b></div>
+<label><input id="mirror" type="checkbox"> Mirror course and restart</label><h3>How the rover decides</h3>
+<ol><li>Drive while the path is clear.</li><li>Brake at the threshold.</li><li>Measure the left gap.</li><li>Measure the right gap.</li><li>Pivot toward more space.</li></ol>
+<p>Real ultrasonic sensors time an echo. Distance = sound speed × echo time ÷ 2. The pulse travels out and back.</p>
+<p>This simulation uses a single ray and an illustrative scale. Real echoes can vary.</p>
+</aside></main>
+<dialog><button id="close">Close</button><h2>Explorer controls</h2><p>Watch demo starts a simulated course. Next step runs to the next decision and pauses. Drag to change the camera angle.</p><p>Drag to orbit. Scroll or pinch to zoom. Select a part on the rover or in the list to inspect it. Select it again to clear.</p><p>Explode separates the assemblies. X-ray fades the chassis. Use the eye beside any part to hide or restore it.</p><p>The curved arrow restores the original model and camera. This conceptual model omits wiring and some mounting hardware.</p></dialog>
+<script type="module" src="./main.js"></script></body></html>
+
+
